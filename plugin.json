@@ -1,0 +1,17 @@
+{
+  "name": "sql-data-integrity-constraints",
+  "displayName": "Enforcing Business Invariants with Check, Exclusion, and Unique Constraints (Thực thi Quy tắc Nghiệp vụ bằng Check, Exclusion và Unique Constraints)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/sql-data-integrity-constraints",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Enforcing Business Invariants with Check, Exclusion, and Unique Constraints | Thực thi Quy tắc Nghiệp vụ bằng Check, Exclusion và Unique Constraints - Mã hóa các bất biến nghiệp vụ",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply sql-data-integrity-constraints (Thực thi Quy tắc Nghiệp vụ bằng Check, Exclusion và Unique Constraints) to my current task",
+    "Validate inputs and checklist for sql-data-integrity-constraints"
+  ]
+}
